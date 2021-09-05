@@ -1,0 +1,1 @@
+![OMG V2-S](https://ae01.alicdn.com/kf/Haf4b429b78784cc8b59059415c4cfa24p/OMG-All-Metal-Aluminum-Direct-Extrud-Dual-Drive-Bowden-For-3D-Printer-Ender-3-Update-Orbiter.jpg_Q90.jpg_.webp)
